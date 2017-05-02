@@ -1,0 +1,3 @@
+- Crime Datasets on Open Government Data Portals:  http://us-city.census.okfn.org/dataset/crime-stats
+- An official list of OGD portals: https://www.data.gov/open-gov/
+- Previous work on structured OGD integration: http://online.liebertpub.com/doi/abs/10.1089/big.2014.0020
