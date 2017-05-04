@@ -1,6 +1,6 @@
 **Integrating Crime Datasets in OGD platform**
 
-See Google Drive Link for tables
+See Google Slides for details https://docs.google.com/a/uw.edu/presentation/d/1dDweTXoLTZrjRbNd_PSrjcflS2UeY-fmYFe5102REIE/edit?usp=sharing   
 
 ## Challenges and solutions identified by previous lit
 
